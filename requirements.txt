@@ -23,7 +23,7 @@ pytest-cov==7.0.0
 python-dotenv==1.2.1
 pytokens==0.3.0
 PyYAML==6.0.3
-requests==2.32.5
+requests==2.33.0
 ruff==0.14.11
 urllib3==2.6.3
 virtualenv==20.36.1
